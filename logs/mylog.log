@@ -1,0 +1,189 @@
+[INFO ] 2025-10-26 00:12:24.744 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 00:12:38.594 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 00:12:38.830 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 00:12:40.457 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 00:12:43.171 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 00:12:47.798 [main] StepDef - User clicked on login button
+[WARN ] 2025-10-26 00:12:47.884 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 00:12:47.885 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 00:12:52.621 [main] StepDef - User clicked on logout button
+[WARN ] 2025-10-26 00:12:52.729 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 00:12:52.731 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 00:12:55.568 [main] StepDef - Chrome browser closed
+[INFO ] 2025-10-26 00:12:55.585 [main] StepDef - all browser closed...
+[INFO ] 2025-10-26 01:22:17.145 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 01:22:17.327 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 01:22:18.387 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 01:22:19.674 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 01:22:22.907 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 01:22:23.844 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 01:22:23.845 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 01:22:27.505 [main] StepDef - User clicked on logout button
+[INFO ] 2025-10-26 01:22:27.538 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 01:22:27.538 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 01:22:29.734 [main] StepDef - Chrome browser closed
+[INFO ] 2025-10-26 01:22:29.738 [main] StepDef - all browser closed...
+[INFO ] 2025-10-26 01:33:05.753 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 01:33:05.772 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 01:33:05.858 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 01:33:06.979 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 01:33:08.025 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 01:33:11.891 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 01:33:12.762 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 01:33:12.763 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 01:33:16.385 [main] StepDef - User clicked on logout button
+[INFO ] 2025-10-26 01:33:16.440 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 01:33:16.440 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 01:33:18.744 [main] StepDef - Chrome browser closed
+[INFO ] 2025-10-26 01:34:00.174 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 01:34:00.186 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 01:34:00.267 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 01:34:01.116 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 01:34:02.155 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 01:34:04.289 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 01:34:05.301 [main] StepDef - all browser closed...
+[INFO ] 2025-10-26 17:51:24.166 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 17:51:24.211 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 17:51:24.400 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 17:51:25.962 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 17:51:28.341 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 17:51:30.923 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 17:51:30.997 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 17:51:30.998 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 17:51:36.181 [main] StepDef - User clicked on logout button
+[INFO ] 2025-10-26 17:51:36.301 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 17:51:36.302 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 17:51:38.715 [main] StepDef - Chrome browser closed
+[INFO ] 2025-10-26 18:16:17.088 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 18:16:17.120 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 18:16:17.328 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 18:16:19.422 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 18:16:21.677 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 18:16:24.399 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 18:16:25.017 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 18:16:25.018 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 18:16:28.949 [main] StepDef - User clicked on logout button
+[INFO ] 2025-10-26 18:16:29.046 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 18:16:29.047 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 18:16:31.387 [main] StepDef - Chrome browser closed
+[INFO ] 2025-10-26 18:21:08.476 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 18:21:08.517 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 18:21:08.716 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 18:21:11.632 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 18:21:13.563 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 18:21:16.991 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 18:21:18.693 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 18:21:18.694 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 18:21:22.880 [main] StepDef - User clicked on logout button
+[INFO ] 2025-10-26 18:21:23.029 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 18:21:23.030 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 18:21:25.359 [main] StepDef - Chrome browser closed
+[INFO ] 2025-10-26 23:05:15.390 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 23:05:15.431 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 23:05:15.543 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 23:05:16.600 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 23:05:17.910 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 23:05:21.121 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 23:05:21.447 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 23:05:21.449 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 23:05:26.553 [main] StepDef - User clicked on logout button
+[INFO ] 2025-10-26 23:05:26.601 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 23:05:26.602 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 23:05:28.820 [main] StepDef - Chrome browser closed
+[INFO ] 2025-10-26 23:05:30.398 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 23:05:30.398 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 23:05:30.409 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 23:05:30.908 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 23:05:32.222 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 23:05:35.333 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 23:05:36.260 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 23:05:36.261 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 23:05:40.600 [main] StepDef - User clicked on logout button
+[INFO ] 2025-10-26 23:05:40.649 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 23:05:40.649 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 23:05:42.868 [main] StepDef - Chrome browser closed
+[INFO ] 2025-10-26 23:06:48.625 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 23:06:48.646 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 23:06:48.740 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 23:06:49.904 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 23:06:50.936 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 23:06:53.202 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 23:06:53.986 [main] StepDef - Dashboard page title matched..
+[INFO ] 2025-10-26 23:06:54.330 [main] StepDef - User clicked on customer menu
+[INFO ] 2025-10-26 23:06:57.340 [main] StepDef - User clicked on customer submenu option...
+[INFO ] 2025-10-26 23:06:58.910 [main] StepDef - User clicked on Add new Button...
+[INFO ] 2025-10-26 23:07:00.945 [main] StepDef - Add page title matched...
+[INFO ] 2025-10-26 23:07:02.961 [main] StepDef - User start adding information...
+[INFO ] 2025-10-26 23:07:04.881 [main] StepDef - User added all information successfully.
+[INFO ] 2025-10-26 23:07:05.927 [main] StepDef - User clicked on Save Button...
+[INFO ] 2025-10-26 23:07:08.369 [main] StepDef - User added new customer successfully and get success message..
+[INFO ] 2025-10-26 23:07:08.573 [main] StepDef - Chrome browser closed
+[INFO ] 2025-10-26 23:07:10.131 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 23:07:10.131 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 23:07:10.150 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 23:07:11.222 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 23:07:12.381 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 23:07:14.884 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 23:07:15.250 [main] StepDef - Dashboard page title matched..
+[INFO ] 2025-10-26 23:07:16.339 [main] StepDef - User clicked on customer menu
+[INFO ] 2025-10-26 23:07:19.346 [main] StepDef - User clicked on customer submenu option...
+[INFO ] 2025-10-26 23:07:20.327 [main] StepDef - User entered email address to search exixtin user mail id
+[INFO ] 2025-10-26 23:07:22.542 [main] StepDef - User clicked on search button...
+[INFO ] 2025-10-26 23:07:24.774 [main] StepDef - all browser closed...
+[INFO ] 2025-10-26 23:07:26.661 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 23:07:26.661 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 23:07:26.666 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 23:07:27.502 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 23:07:28.587 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 23:07:30.789 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 23:07:42.133 [main] StepDef - Dashboard page title matched..
+[INFO ] 2025-10-26 23:07:42.395 [main] StepDef - User clicked on customer menu
+[INFO ] 2025-10-26 23:07:45.525 [main] StepDef - User clicked on customer submenu option...
+[INFO ] 2025-10-26 23:07:46.374 [main] StepDef - User trying to search user by first name and added first name 
+[INFO ] 2025-10-26 23:07:46.477 [main] StepDef - User added last name
+[INFO ] 2025-10-26 23:07:48.656 [main] StepDef - User clicked on search button...
+[INFO ] 2025-10-26 23:07:50.870 [main] StepDef - all browser closed...
+[INFO ] 2025-10-26 23:08:26.317 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 23:08:26.334 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 23:08:26.485 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 23:08:27.473 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 23:08:28.536 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 23:08:33.759 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 23:08:36.042 [main] StepDef - Dashboard page title matched..
+[INFO ] 2025-10-26 23:08:36.348 [main] StepDef - User clicked on customer menu
+[INFO ] 2025-10-26 23:08:39.358 [main] StepDef - User clicked on customer submenu option...
+[INFO ] 2025-10-26 23:08:41.054 [main] StepDef - User clicked on Add new Button...
+[INFO ] 2025-10-26 23:08:43.088 [main] StepDef - Add page title matched...
+[INFO ] 2025-10-26 23:08:45.102 [main] StepDef - User start adding information...
+[INFO ] 2025-10-26 23:08:47.068 [main] StepDef - User added all information successfully.
+[INFO ] 2025-10-26 23:08:51.411 [main] StepDef - User clicked on Save Button...
+[INFO ] 2025-10-26 23:08:53.751 [main] StepDef - User added new customer successfully and get success message..
+[INFO ] 2025-10-26 23:08:53.965 [main] StepDef - Chrome browser closed
+[INFO ] 2025-10-26 23:11:56.602 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 23:11:56.617 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 23:11:56.741 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 23:11:57.695 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 23:11:58.684 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 23:12:01.248 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 23:12:02.149 [main] StepDef - Dashboard page title matched..
+[INFO ] 2025-10-26 23:12:02.363 [main] StepDef - User clicked on customer menu
+[INFO ] 2025-10-26 23:12:05.390 [main] StepDef - User clicked on customer submenu option...
+[INFO ] 2025-10-26 23:12:06.957 [main] StepDef - User clicked on Add new Button...
+[INFO ] 2025-10-26 23:12:08.998 [main] StepDef - Add page title matched...
+[INFO ] 2025-10-26 23:12:11.009 [main] StepDef - User start adding information...
+[INFO ] 2025-10-26 23:12:12.589 [main] StepDef - User added all information successfully.
+[INFO ] 2025-10-26 23:12:13.845 [main] StepDef - User clicked on Save Button...
+[INFO ] 2025-10-26 23:12:16.419 [main] StepDef - User added new customer successfully and get success message..
+[INFO ] 2025-10-26 23:12:16.811 [main] StepDef - Chrome browser closed
+[INFO ] 2025-10-26 23:12:18.373 [main] StepDef - Chrome driver executed..
+[INFO ] 2025-10-26 23:12:18.373 [main] StepDef - Browser is loaunched for demo
+[INFO ] 2025-10-26 23:12:18.379 [main] StepDef - User launch Chrome browser.
+[INFO ] 2025-10-26 23:12:19.382 [main] StepDef - User opened URL
+[INFO ] 2025-10-26 23:12:20.528 [main] StepDef - User entered emailid and password
+[INFO ] 2025-10-26 23:12:22.419 [main] StepDef - User clicked on login button
+[INFO ] 2025-10-26 23:12:22.546 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 23:12:22.546 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 23:12:26.571 [main] StepDef - User clicked on logout button
+[INFO ] 2025-10-26 23:12:26.625 [main] StepDef - Page title matched
+[INFO ] 2025-10-26 23:12:26.625 [main] StepDef - User successfully logged
+[INFO ] 2025-10-26 23:12:28.937 [main] StepDef - Chrome browser closed
