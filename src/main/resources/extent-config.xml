@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        
+        <!-- Report Title -->
+        <reportName>Automation Test Report</reportName>
+        <documentTitle>Cucumber Execution Report - nopCommerce</documentTitle>
+        
+        <!-- Theme: standard or dark -->
+        <theme>standard</theme>
+
+        <!-- Encoding -->
+        <encoding>UTF-8</encoding>
+
+        <!-- Chart settings -->
+        <protocol>https</protocol>
+       
+         <!-- Timestamp and Date Format -->
+        <timeStampFormat>dd-MMM-yyyy HH:mm:ss</timeStampFormat>
+               
+        <!-- Show test start and end times -->
+        <enableTimeline>true</enableTimeline>
+        <enableDevice>true</enableDevice>
+        <enableAuthor>true</enableAuthor>
+
+        <!-- Report Headline / Info -->
+        <info>
+            <application>nopCommerce</application>
+            <environment>QA</environment>
+            <browser>Chrome</browser>
+            <tester>Vishal</tester>
+        </info>
+
+        <!-- Add custom CSS or JS -->
+        <css>
+            <![CDATA[
+                .badge-primary {
+                    background-color: #00bcd4;
+                }
+                .report-name {
+                    color: #00e676;
+                    font-weight: bold;
+                }
+            ]]>
+        </css>
+
+        <js>
+            <![CDATA[
+                console.log("Extent Report Loaded Successfully!");
+            ]]>
+        </js>
+
+    </configuration>
+</extentreports>

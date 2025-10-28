@@ -14,7 +14,8 @@ import io.cucumber.junit.CucumberOptions;
                  dryRun = false, 
                  monochrome = true, 
                  tags = "@sanity", //"@sanity or @regression" // "@sanity and @regression" //"@sanity and not @regression"
-                 plugin = { "pretty","html:target/cucumber_reports/Cucumber_sanity_both_feature.html"}) //- this for html report
+                 plugin = {"com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:"}) // this for extent report 
+                 //plugin = { "pretty","html:target/cucumber_reports/Cucumber_sanity_both_feature.html"}) //- this for html report
                 //plugin = { "pretty","json:target/cucumber_reports/cucumber1.json"}) // this for json report
                 //plugin = { "pretty","junit:target/cucumber_reports/cucumber2.xml"}) // this for xml report //loginfeature
 

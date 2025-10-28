@@ -12,6 +12,7 @@ import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 
 import io.cucumber.java.After;
+import io.cucumber.java.AfterStep;
 import io.cucumber.java.Before;
 import io.cucumber.java.Scenario;
 import io.cucumber.java.en.Given;
@@ -373,7 +374,7 @@ public class StepDef extends BaseClass
 	}
 	
 	// browser quitting method 
-	@After
+	//@After
 	public void tearDown(Scenario sc) throws Throwable
 	{
 		System.out.println("Closing browser");
@@ -397,4 +398,16 @@ public class StepDef extends BaseClass
 		driver.quit();
 	}
   }
+
+	@AfterStep // it will execute after each steps  
+	public void addScreenshot(Scenario scenario) 
+	{
+		
+		if (scenario.isFailed()) // if some steps fails then only it will execute
+		{
+			final byte[] screenshot = ((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES);
+			scenario.attach(screenshot, "image/png", scenario.getName());
+		}
+	}
+	
 }
